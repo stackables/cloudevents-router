@@ -30,7 +30,7 @@
   },
   "homepage": "https://github.com/stackables/cloudevents-router#readme",
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.3",
     "@google/events": "^5.4.0",
     "@tsconfig/node26": "^26.0.0",
